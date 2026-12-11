@@ -1,4 +1,4 @@
-package io.github.bizcub.hideHUD.platform;
+package io.github.bizcub.hideHUD.forge;
 
 import net.minecraftforge.fml.common.Mod;
 
